@@ -1,0 +1,13 @@
+#!name=京东商品页隐藏直播讲解并阻止直播加载
+#!desc=隐藏直播讲解，拦截已识别的直播详情接口和两个拉流域名。
+
+[Rule]
+DOMAIN,zt-pull-ai.jdcloud.com,REJECT
+DOMAIN,jdpull-las.jd.com,REJECT
+
+[Rewrite]
+^https?://api\.m\.jd\.com/client\.action\?(?:[^#]*&)?functionId=(?:liveBasicDetailV12010|liveSimpleDetailV1206)(?:&|$) reject
+^https://api\.m\.jd\.com/client\.action\?(?:[^#]*&)?functionId=asyncWare(?:&|$) response-body-json-jq 'if (.mergePatches | type) == "array" then .mergePatches |= map(if (.data.liveInfo.controlByLiveIcon.newfloatMsg.text? == "直播讲解" or .data.liveInfo.firstFloatMsg? == "直播讲解") then del(.data.liveInfo) else . end) else . end'
+
+[Mitm]
+hostname = api.m.jd.com
