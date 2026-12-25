@@ -71,7 +71,9 @@ DOMAIN-SUFFIX,misaka.si
 # > 乐蛙
 DOMAIN-SUFFIX,taotu.ink
 
-
 # > paul
 DOMAIN-SUFFIX,imetyou.top
 
+# > 叔服
+DOMAIN-SUFFIX,shufu.club
+IP-CIDR,192.200.117.202/32,no-resolve
