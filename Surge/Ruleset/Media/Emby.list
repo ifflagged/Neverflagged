@@ -74,6 +74,9 @@ DOMAIN-SUFFIX,taotu.ink
 # > paul
 DOMAIN-SUFFIX,imetyou.top
 
+# > 略略略
+DOMAIN-SUFFIX,5671234.xyz
+
 # > 叔服
 DOMAIN-SUFFIX,shufu.club
 IP-CIDR,192.200.117.202/32,no-resolve
