@@ -3,10 +3,10 @@
 #!category= Jacob
 
 [Header Rewrite]
-http-request (?i)^https:\/\/.*\.githubusercontent\.com\/ header-del "Accept-Language"
-http-request (?i)^https:\/\/.*\.githubusercontent\.com\/ header-add "Accept-Language" "en-us"
-http-request (?i)^https:\/\/github\.com\/ header-del "Accept-Language"
-http-request (?i)^https:\/\/github\.com\/ header-add "Accept-Language" "en-us"
+http-request (?i)^https:\/\/.*\.githubusercontent\.com\/ header-del Accept-Language
+http-request (?i)^https:\/\/.*\.githubusercontent\.com\/ header-add Accept-Language en-us
+http-request (?i)^https:\/\/github\.com\/ header-del Accept-Language
+http-request (?i)^https:\/\/github\.com\/ header-add Accept-Language en-us
 
 [Script]
 GitHub CDN = type=http-request, pattern=(?i)^https?:\/\/raw\.githubusercontent\.com\/.+, script-path=https://github.com/ifflagged/Neverflagged/raw/main/Surge/Scripts/GitHub.js, timeout=5
