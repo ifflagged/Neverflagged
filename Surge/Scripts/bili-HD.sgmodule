@@ -1,0 +1,5 @@
+#!name=bili-HD
+#!desc=bili-HD 特殊处理
+
+[Script]
+bili-HD = type=http-response, pattern=^https:\/\/app\.bilibili\.com\/x\/v2\/account\/myinfo\?, script-path=https://github.com/ifflagged/Neverflagged/raw/main/Surge/Scripts/bili-HD.js, requires-body=true
